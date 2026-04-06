@@ -1,0 +1,15 @@
+com\example\eventmanager\repo\UserRepository.class
+com\example\eventmanager\telegram\EventManagerBot.class
+com\example\eventmanager\entity\TaskStatus.class
+com\example\eventmanager\entity\QuestTaskEntity.class
+com\example\eventmanager\repo\QuestAssignmentRepository.class
+com\example\eventmanager\entity\UserQuestPartnerEntity.class
+com\example\eventmanager\entity\ProofType.class
+com\example\eventmanager\repo\QuestTaskRepository.class
+com\example\eventmanager\entity\QuestAssignmentEntity.class
+com\example\eventmanager\repo\UserQuestPartnerRepository.class
+com\example\eventmanager\telegram\UserSession.class
+com\example\eventmanager\entity\UserEntity.class
+com\example\eventmanager\entity\Difficulty.class
+com\example\eventmanager\telegram\UserSession$PendingDifficultyType.class
+com\example\eventmanager\telegram\UserSession$PendingDifficulty.class
